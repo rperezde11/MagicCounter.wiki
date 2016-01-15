@@ -1,23 +1,22 @@
 ### MAGIC COUNTER
 
 Funcionalidades por hacer:
-=========================
 
-1. Hacer que se puedan sumar y restar los números.
+1. 1. Hacer que se puedan sumar y restar los números.
 
-2. Mejorar la transición inicial.
+1. 2. Mejorar la transición inicial.
 
-3. Añadir menu de opciones para poner funcionalidades.
+1. 3. Añadir menu de opciones para poner funcionalidades.
 
-4. Poner opciones en el menú de opciones
-  - Dado
-  - Cambiar imagen
-  - Configuración
-  - [···]
+1. 4. Poner opciones en el menú de opciones
+1.   - Dado
+1.   - Cambiar imagen
+1.   - Configuración
+1.   - [···]
 
-5. Implementar el dado.
+1. 5. Implementar el dado.
 
-6. Implementar el cambio de imagen.
+1. 6. Implementar el cambio de imagen.
 
 7. Implementar el manú de configuración.
 
