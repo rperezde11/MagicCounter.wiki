@@ -2,6 +2,7 @@
 
 Funcionalidades por hacer:
 
+
 1. Hacer que se puedan sumar y restar los números.
 
 2. Mejorar la transición inicial.
