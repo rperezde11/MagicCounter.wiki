@@ -8,9 +8,9 @@ Funcionalidades por hacer:
 
 > 3. [ ] Añadir menu de opciones para poner funcionalidades.
 
-> 4. Poner opciones en el menú de opciones
+> 4. [ ] Poner opciones en el menú de opciones
 >  - [ ] Dado
->  - [ ]Cambiar imagen
+>  - [ ] Cambiar imagen
 >  - [ ] Configuración
 >  - [···]
 
