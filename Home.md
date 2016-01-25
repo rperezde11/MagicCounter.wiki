@@ -2,7 +2,7 @@
 
 Funcionalidades por hacer:
 
-> 1. Hacer que se puedan sumar y restar los números.
+> 1. - [X] Hacer que se puedan sumar y restar los números. (DONE)
 
 > 2. Mejorar la transición inicial.
 
