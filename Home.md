@@ -2,22 +2,35 @@
 
 Funcionalidades por hacer:
 
-> - [X] Hacer que se puedan sumar y restar los números.
+1. Hacer que se puedan sumar y restar los números.
 
-> - [ ] Mejorar la transición inicial.
+2. Mejorar la transición inicial.
 
-> - [ ] Añadir menu de opciones para poner funcionalidades.
+3. Añadir menu de opciones para poner funcionalidades.
 
-> - [ ] Poner opciones en el menú de opciones
->  - [ ] Dado
->  - [ ] Cambiar imagen
->  - [ ] Configuración
->  - [··· To add more ...]
+4. Poner opciones en el menú de opciones
+   * Dado
+   * Cambiar imagen
+   * Configuración
+   * [··· To add more ...]
 
-> - [ ] Implementar el dado.
+5. Implementar el dado.
 
-> - [ ] Implementar el cambio de imagen.
+6. Implementar el cambio de imagen.
 
-> - [ ] Implementar el manú de configuración.
+7. Implementar el manú de configuración.
 
-> [···]
+8. [···]
+
+### Prioridad A
+- [X] Hacer que se puedan sumar y restar los números.
+- [ ] Añadir menu de opciones para poner funcionalidades.
+
+### Prioridad B
+- [ ] Cambiar imagenes
+- [ ] Menú de opciones
+  - [ ] Dado
+  - [ ] Configuración
+
+### Prioridad C
+- [ ] Mejorar transición inicial.
