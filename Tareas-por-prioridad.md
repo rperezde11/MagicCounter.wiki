@@ -2,13 +2,13 @@
 
 ##### Prioridad A
 - [X] Hacer que se puedan sumar y restar los números.
-- [ ] Añadir menu de opciones para poner funcionalidades. (En proceso. 4)
+- [X] Añadir menu de opciones para poner funcionalidades.
 
 ##### Prioridad B
-- [ ] Cambiar imagenes
+- [X] Cambiar imagenes
 - [ ] Menú de opciones
   - [ ] Dado
   - [ ] Configuración
 
 ##### Prioridad C
-- [ ] Mejorar transición inicial.
+- [X] Mejorar transición inicial.
